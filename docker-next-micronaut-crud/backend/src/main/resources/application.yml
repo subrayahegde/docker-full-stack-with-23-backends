@@ -1,0 +1,12 @@
+micronaut:
+  application:
+    name: backend
+  server:
+    port: 5000
+    cors:
+      enabled: true # Allows your Next.js frontend on port 3000 to make requests
+
+datasources:
+  default:
+    dialect: POSTGRES
+
